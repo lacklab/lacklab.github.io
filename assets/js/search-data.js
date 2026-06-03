@@ -519,13 +519,8 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/2026-01-isabelle/";
-            },},{id: "news-berkay-presented-at-vpc-terry-fox-seminar-series",
-          title: 'Berkay presented at VPC Terry Fox Seminar Series!',
-          description: "",
-          section: "News",handler: () => {
-              window.location.href = "/news/2026-01-berkayterryfox/";
-            },},{id: "news-",
-          title: '',
+            },},{id: "news-ivan-presented-in-aacr-special-conference-in-cancer-research-innovations-in-prostate-cancer-research-and-treatment-in-boston",
+          title: 'Ivan presented in AACR Special Conference in Cancer Research Innovations in Prostate Cancer...',
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/2026-01-ivanaacr/";
@@ -534,6 +529,11 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/2026-01-tubitak1001/";
+            },},{id: "news-berkay-presented-at-vpc-terry-fox-seminar-series",
+          title: 'Berkay presented at VPC Terry Fox Seminar Series!',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/2026-01-berkayterryfox/";
             },},{id: "news-berkay-presented-at-vpc-terry-fox-seminar-series",
           title: 'Berkay presented at VPC Terry Fox Seminar Series!',
           description: "",
