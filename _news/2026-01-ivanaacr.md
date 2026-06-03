@@ -1,5 +1,5 @@
 ---
-title: Ivan presented in AACR Special Conference in Cancer Research: Innovations in Prostate Cancer Research and Treatment in Boston!
+title: Ivan presented in AACR Special Conference in Cancer Research Innovations in Prostate Cancer Research and Treatment in Boston!
 date: 2026-01-02 07:59:00-0400
 inline: false
 ---
