@@ -725,6 +725,13 @@ ninja.data = [{
           section: "Team",handler: () => {
               window.location.href = "/team/zeynep/";
             },},{
+        id: 'social-ubc',
+        title: 'Ubc',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://www.ubc.ca/", "_blank");
+        },
+      },{
         id: 'social-bluesky',
         title: 'Bluesky',
         section: 'Socials',
@@ -751,5 +758,12 @@ ninja.data = [{
         section: 'Socials',
         handler: () => {
           window.open("https://twitter.com/lack_lab", "_blank");
+        },
+      },{
+        id: 'social-vpc',
+        title: 'Vpc',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://www.prostatecentre.com/", "_blank");
         },
       },];
