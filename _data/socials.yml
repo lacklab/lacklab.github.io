@@ -2,6 +2,11 @@
 # the commented lines are the default social media links supported by the template
 # the socials will be displayed in the order they are defined here
 
+ubc: # can be any name here other than the ones already defined above
+  logo: assets/img/ubc.png # can be png, svg, jpg
+  title: UBC
+  url: https://www.ubc.ca/
+
 # acm_id: # your dl.acm.org/profile/id
 # blogger_url: # your blogger URL
 bluesky_url: https://lacklab.bsky.social
@@ -43,9 +48,11 @@ instagram_id: lacklaboratory
 # wikipedia_id: # your wikipedia id (Case sensitive)
 # work_url: # work page URL
 x_username: lack_lab
+# ubc: a
+# vpc: a
 # youtube_id: # your youtube channel id (youtube.com/@<youtube_id>)
 # zotero_username: # your zotero username
-# custom_social: # can be any name here other than the ones already defined above
-#   logo: https://www.alberteinstein.com/wp-content/uploads/2024/03/cropped-favicon-192x192.png # can be png, svg, jpg
-#   title: Custom Social
-#   url: https://www.alberteinstein.com/
+vpc:
+  logo: assets/img/vpc.png
+  title: VPC
+  url: https://www.prostatecentre.com/

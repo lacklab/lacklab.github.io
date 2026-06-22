@@ -8,8 +8,8 @@ joined: 2011
 
 <p>
     <b>Academic Experience</b><br>
-    2015 - Current: Associate Professor - School of Medicine, Koç University <br>
     2017 - Current: Senior Research Scientist - Vancouver Prostate Centre<br>
+    2015 - Current: Associate Professor - School of Medicine, Koç University <br>
     2011 - 2015: Assistant Professor - School of Medicine, Koç University <br>
     2009 - 2011: Postdoctoral Fellowship with Professor Paul Rennie and Dr. Emma Guns - Vancouver
     Prostate Centre<br>
