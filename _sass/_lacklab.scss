@@ -1,0 +1,183 @@
+/*******************************************************************************
+ * Lack Lab site-specific styles
+ *
+ * Ported from the pre-v1 local edits to _sass/_base.scss and _sass/_layout.scss.
+ * Loaded last from assets/css/main.scss so these win over al_folio_core defaults.
+ ******************************************************************************/
+
+// Typography: Hanken Grotesk everywhere (font is loaded via
+// third_party_libraries.google_fonts in _config.yml)
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+em,
+div,
+li,
+span,
+strong {
+  font-family: "Hanken Grotesk", sans-serif;
+}
+
+table {
+  td,
+  th {
+    color: var(--global-text-color);
+  }
+}
+
+// Social (bottom of home page): UBC / VPC logos keep their aspect ratio
+.social .contact-icons a img {
+  width: auto;
+  height: 4rem;
+}
+
+// Font Awesome 7 makes icons fixed-width by default; keep the natural widths
+// the social row had before the v1 upgrade.
+.social .contact-icons a i {
+  --fa-width: auto;
+  width: auto;
+}
+
+// Footer (only rendered when footer_enabled: true)
+footer.fixed-bottom {
+  font-size: 0.6rem;
+
+  .container {
+    padding-top: 7px;
+    padding-bottom: 6px;
+  }
+}
+
+// Publications
+.publications h2.bibliography {
+  color: rgba(0, 0, 0, 0.7);
+  margin-bottom: -2rem;
+}
+
+// Pages, home page header and posts
+.post {
+  .post-title {
+    font-size: 4rem;
+    font-weight: 500;
+    line-height: 0.8;
+  }
+
+  .post-subtitle {
+    font-size: 1.5rem;
+    font-weight: 500;
+    line-height: 1.1;
+  }
+
+  .post-content {
+    blockquote {
+      border-left: 5px solid var(--global-theme-color);
+      padding: 8px;
+    }
+  }
+}
+
+// News items (_layouts/post.liquid)
+.news-post {
+  .post-title {
+    font-size: 2.5rem;
+  }
+
+  .post-meta {
+    color: var(--global-text-color-light);
+    font-size: 0.875rem;
+    margin-bottom: 0;
+  }
+
+  .post-content {
+    blockquote {
+      border-left: 5px solid var(--global-theme-color);
+      padding: 8px;
+    }
+  }
+}
+
+// Previous / next navigation on news items
+.post-nav {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+
+  div {
+    flex: 1 1 0;
+
+    &:first-child {
+      padding-right: 0.5em;
+    }
+
+    &:last-child {
+      padding-left: 0.5em;
+      text-align: right;
+    }
+  }
+
+  a {
+    span {
+      color: var(--global-theme-color);
+
+      &:hover {
+        color: var(--global-theme-color);
+        text-decoration: underline;
+      }
+    }
+  }
+}
+
+// Visually hidden, screen-reader-only text
+.unsighted {
+  border: 0;
+  clip: rect(1px, 1px, 1px, 1px);
+  clip-path: inset(50%);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  width: 1px;
+  word-wrap: normal !important;
+}
+
+// Workaround for al_folio_bootstrap_compat 1.0.0: its `.collapse { visibility: hidden }`
+// also hides the desktop (expanded) navbar menu, because Tailwind's
+// `.navbar-expand-sm .navbar-collapse` rule only resets `display`. Remove once
+// Bootstrap compat mode is turned off or the gem is fixed.
+@media (min-width: 576px) {
+  .navbar-expand-sm .navbar-collapse {
+    visibility: visible;
+  }
+}
+
+// Bootstrap grid/utility classes used in this site's content that v1 does not
+// provide (Tailwind's `.col-8` means `grid-column: 8`, and the compat layer has
+// no `.col-8` or `.float-md-left`). Remove once content is migrated off Bootstrap.
+.col-8 {
+  position: relative;
+  width: 100%;
+  padding-right: 15px;
+  padding-left: 15px;
+  flex: 0 0 66.6667%;
+  max-width: 66.6667%;
+}
+
+@media (min-width: 576px) {
+  // `.col-sm-4 .col-8` (home page logo): the sm breakpoint must still win.
+  .col-8.col-sm-4 {
+    flex: 0 0 33.3333%;
+    max-width: 33.3333%;
+  }
+}
+
+@media (min-width: 768px) {
+  .float-md-left {
+    float: left !important;
+  }
+}
